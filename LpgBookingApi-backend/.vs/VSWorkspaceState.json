@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Controllers",
+    "\\DTOs",
+    "\\DTOs\\Customer",
+    "\\Entities",
+    "\\Middleware",
+    "\\obj\\Debug",
+    "\\obj\\Release",
+    "\\Repositories",
+    "\\Services"
+  ],
+  "SelectedNode": "\\Controllers\\AuthController.cs",
+  "PreviewInSolutionExplorer": false
+}

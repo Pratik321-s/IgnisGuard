@@ -1,0 +1,6 @@
+@LpgBookingApi_HostAddress = http://localhost:5047
+
+GET {{LpgBookingApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
